@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">StepTrack</string>
+    <string name="label_steps_today">Pasos Hoy</string>
+    <string name="text_keep_walking">¡Sigue caminando!</string>
+    <string name="label_step_history">Historial de Pasos Diarios</string>
+    <string name="text_no_history">Aún no hay registros de pasos. ¡Empieza a caminar!</string>
+
+    <string name="nav_home">Contador</string>
+    <string name="nav_history">Historial</string>
+</resources>
